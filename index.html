@@ -44,7 +44,7 @@
     </footer>
 
     <script>
-        // DATA SISWA (Gabungan dari CSV & PDF)
+        // DATA SISWA LENGKAP
         const students = [
             { name: "Priskila Porulary", pg: 65, essay: 90, final: 80, grade: "B", status: "Lulus", feedback: "Excellent job! Essay sangat rapi dan terstruktur." },
             { name: "Petrice E. de Fretes", pg: 55, essay: 86, final: 74, grade: "B-", status: "Lulus", feedback: "Good work. Pertahankan kemampuan writing-nya." },
@@ -52,6 +52,7 @@
             { name: "Dhea Cristin F. Tato", pg: 35, essay: 89, final: 67, grade: "C", status: "Lulus Bersyarat", feedback: "Writing skill luar biasa, tapi perlu teliti di Pilihan Ganda." },
             { name: "Marko Andreas Ilela", pg: 40, essay: 84, final: 66, grade: "C", status: "Remedial PG", feedback: "Nilai Essay tinggi menyelamatkan nilai akhir. Perbaiki grammar dasar." },
             { name: "Julet S. Minaely", pg: 50, essay: 70, final: 62, grade: "C", status: "Lulus Bersyarat", feedback: "Cukup baik. Perlu latihan lagi penggunaan 'To Be'." },
+            { name: "Fredrica Ch. M. Tanamal", pg: 40, essay: 75, final: 61, grade: "C", status: "Lulus Bersyarat", feedback: "Nilai Essay cukup membantu, namun Pilihan Ganda perlu perbaikan signifikan." },
             { name: "Daffah Maulana", pg: 40, essay: 72, final: 59, grade: "D", status: "Remedial", feedback: "Vocab IT bagus, tapi struktur kalimat dasar masih lemah." },
             { name: "Jeyshen F. Loiulro", pg: 20, essay: 85, final: 59, grade: "D", status: "Remedial PG", feedback: "Sayang sekali, Essay perfect tapi PG sangat rendah. Belajar Tenses lagi." },
             { name: "Gilberth Rizky M.", pg: 30, essay: 75, final: 57, grade: "D", status: "Remedial", feedback: "Usaha bagus di Essay. Tingkatkan ketelitian membaca soal PG." },
@@ -157,7 +158,7 @@
             }
         }
 
-        // Render awal (Urutkan dari nilai tertinggi)
+        // Render awal (Urutkan dari nilai tertinggi ke terendah)
         students.sort((a, b) => b.final - a.final);
         grid.innerHTML = students.map(renderCard).join('');
 
